@@ -1,13 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<!DOCTYPE Book SYSTEM "gapdoc.dtd"
-    [ <!ENTITY Congruence "<Package>Congruence</Package>">
-      <#Include SYSTEM "_entities.xml">
-    ] >
-    
-<Book Name="Congruence">
-
-  <TitlePage>
+<TitlePage>
     <Title>&Congruence;</Title>
     <Subtitle>Congruence subgroups of <M>SL_2(&ZZ;)</M></Subtitle>
     <Version>Version &VERSION;</Version>
@@ -89,19 +80,3 @@
     </Acknowledgements>
 
   </TitlePage>
-
-  <TableOfContents/>
-
-  <Body>
-    <#Include SYSTEM "intro.xml">
-    <#Include SYSTEM "cong.xml">
-    <#Include SYSTEM "farey.xml">
-    <#Include SYSTEM "gens.xml">
-    <#Include SYSTEM "service.xml">
-  </Body>
-
-  <Bibliography Databases="manual"/>
-
-  <TheIndex/>
-
-</Book>
