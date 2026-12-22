@@ -18,12 +18,12 @@ To start to work with the package, you need first to load it as follows:
 gap> LoadPackage("congruence");
 -----------------------------------------------------------------------------
 Loading Congruence 1.2.7 (Congruence subgroups of SL(2,Integers))
-by Ann Dooms (http://homepages.vub.ac.be/~andooms),
-   Eric Jespers (http://homepages.vub.ac.be/~efjesper),
+by Ann Dooms (https://wids.research.vub.be/en/ann-dooms),
+   Eric Jespers (https://ericjespers.github.io/),
    Olexandr Konovalov (https://olexandr-konovalov.github.io/), and
    Helena Verrill (http://www.math.lsu.edu/~verrill).
 maintained by:
-   Ann Dooms (http://homepages.vub.ac.be/~andooms),
+   Ann Dooms (https://wids.research.vub.be/en/ann-dooms),
    Olexandr Konovalov (https://olexandr-konovalov.github.io/), and
    Helena Verrill (http://www.math.lsu.edu/~verrill).
 Homepage: https://gap-packages.github.io/congruence
