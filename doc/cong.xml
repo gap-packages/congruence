@@ -464,7 +464,7 @@ available in &GAP;.
          Arg="G m"/>                                             
   <Description>
     For a congruence subgroup <A>G</A> in the category 
-    <C>IsCongruenceSubgroup</C>, returns random element.
+    <C>IsCongruenceSubgroup</C>, returns a random element.
     In the two-argument form, the second parameter will
     control the absolute value of randomly selected 
     entries of the matrix.
@@ -527,7 +527,7 @@ false
     &Congruence; provides methods for <C>IsSubset</C>
     for congruence subgroups. <C>IsSubset</C> returns <K>true</K> 
     if <A>H</A> is a subset of <A>G</A>. These methods make it possible
-    to use <C>IsSubgroup</C> operation for congruence subgroups.
+    to use the <C>IsSubgroup</C> operation for congruence subgroups.
   </Description>
 </ManSection>
 

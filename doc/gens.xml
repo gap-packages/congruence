@@ -3,12 +3,12 @@
 
 The package &Congruence; provides functions to construct Farey symbols
 for finite index subgroups. The algorithm used in the package allows
-to construct a Farey symbol for any finite index subgroup of <M>SL_2(&ZZ;)</M> 
+one to construct a Farey symbol for any finite index subgroup of <M>SL_2(&ZZ;)</M> 
 for which it is possible to check whether a given matrix belongs to this 
 subgroup or not. <P/>
 
 The development of an algorithm to determine the Farey symbol for a
-subgroup G of a finite index in <M>SL_2(&ZZ;)</M> was started by Ravi
+subgroup G of finite index in <M>SL_2(&ZZ;)</M> was started by Ravi
 Kulkarni in <Cite Key="Kulkarni" /> and later it was improved by Mong-Lung Lang,
 Chong-Hai Lim and Ser-Peow Tan in <Cite Key="LLT-Hecke" />, <Cite Key="LLT-Algorithm" />.
  
@@ -20,7 +20,7 @@ Chong-Hai Lim and Ser-Peow Tan in <Cite Key="LLT-Hecke" />, <Cite Key="LLT-Algor
          Arg="G"  
         Comm="" />
   <Description>
-    For a subgroup of a finite index G, this attribute stores one of the 
+    For a subgroup of finite index G, this attribute stores one of the 
     Farey symbols corresponding 
     to the congruence subgroup <A>G</A>. The algorithm for its computation will work
 for any matrix group for which a membership test is available.

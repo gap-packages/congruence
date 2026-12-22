@@ -22,7 +22,7 @@ group theoretical constructions mostly depends on whether they could be
 expressed in terms of group generators or not.
 <P/>
 
-For the theoretical backround, we refer to <Cite Key="LLT-Hecke" />,
+For the theoretical background, we refer to <Cite Key="LLT-Hecke" />,
 <Cite Key="LLT-Algorithm" />, <Cite Key="CLT" /> and <Cite Key="Kulkarni" />.
 
 
@@ -45,7 +45,7 @@ previous releases of &GAP;&nbsp;4 is guaranteed.
 <P/>
 
 Installation of the package is standard and follows the guidelines from the 
-&GAP; manual (see <Ref Sect="Installing a GAP Package" BookName="ref"/>.  
+&GAP; manual (see <Ref Sect="Installing a GAP Package" BookName="ref"/>).  
 After the package is installed, you can start &GAP; and load 
 the &Congruence; package using the command:
 
