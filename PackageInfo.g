@@ -37,7 +37,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "andooms@vub.ac.be",
-    WWWHome       := "http://homepages.vub.ac.be/~andooms",
+    WWWHome       := "https://wids.research.vub.be/en/ann-dooms",
     PostalAddress := Concatenation( [
                      "Department of Mathematics\n",
                      "Vrije Universiteit Brussel\n", 
@@ -51,7 +51,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := false,
     Email         := "efjesper@vub.ac.be",
-    WWWHome       := "http://homepages.vub.ac.be/~efjesper",
+    WWWHome       := "https://ericjespers.github.io/",
     PostalAddress := Concatenation( [
                      "Department of Mathematics\n",
                      "Vrije Universiteit Brussel\n", 
